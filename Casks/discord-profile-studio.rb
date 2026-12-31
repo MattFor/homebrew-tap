@@ -1,9 +1,9 @@
 cask "discord-profile-studio" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.0"
-  sha256 arm:   "f4351c5284c76af694f546354657e9c66c0fa80c347ba2d418a0dd8178bfd03e",
-         intel: "857b2ac13f022c9ccd695bdac442885e3ef402231fe3f6e97e581f1db99e39eb"
+  version "1.0.1"
+  sha256 arm:   "a0135fd38d94b6e71f21e63074989f67c6e6577d5ffc20dde2af586dd4a8a171",
+         intel: "4cbbb9057a7ec7dc04b560f70fd7d9196285d822515aa7c131570e0e051e5def"
 
   url "https://github.com/MattFor/discord-profile-studio/releases/download/v#{version}/Discord-Profile-Studio-macos-#{arch}.dmg"
   name "Discord Profile Studio"
